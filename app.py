@@ -106,7 +106,10 @@ with gr.Blocks(theme = gr.themes.Glass()) as dashboard:
     submit_button.click( fn = recommend_book,
                          inputs = [user_query, category_dropdown, tone_dropdown],
                          outputs = output)
-
+    gr.Markdown("""
+    ---
+    © 2026 Ark Sanvi | IIT Kharagpur
+    """)
     if __name__ == "__main__":
         dashboard.launch(debug = True)
 
